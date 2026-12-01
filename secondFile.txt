@@ -2,6 +2,8 @@ Second file, line 1
 Second file, line 2
 Second file, line 3 (changed in git_1)
 Second file, line 4 (changed in git_1)
+Second file, line 3 (changed in git_2)
+Second file, line 4 (changed in git_2)
 Second file, line 5
 Second file, line 6
 Second file, line 7
