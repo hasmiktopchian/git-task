@@ -1,6 +1,6 @@
 First file, line 1
-First file, line 2
-First file, line 3
+First file, line 2 (step 7)
+First file, line 3 (step 7)
 First file, line 4
 First file, line 5
 First file, line 6
