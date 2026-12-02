@@ -6,5 +6,5 @@ First file, line 5
 First file, line 6 (step 8)
 First file, line 7 (step 8)
 First file, line 8
-First file, line 9
-First file, line 10
+First file, line 9 (step 18)
+First file, line 10 (step 18)
